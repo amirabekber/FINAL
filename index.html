@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovieHub</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <div class="logo" onclick="window.location.href='index.html'">🍿 MovieHub</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="movies.html">Movies</a>
+    <a href="movies-table.html">Database</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <button id="openLogin">Login</button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>🍿 MovieHub</h1>
+    <p>Watch the latest movies, ratings and trailers ⭐</p>
+    <button class="btn">🎬 Watch Now</button>
+  </div>
+</section>
+
+<section class="new-movies">
+  <h2>🎬 New Movies</h2>
+  <p>Latest releases you should watch this week ⭐</p>
+
+  <div class="filter-box">
+    <button class="filter-btn" data-category="all">All</button>
+    <button class="filter-btn" data-category="sci-fi">Sci-Fi</button>
+    <button class="filter-btn" data-category="drama">Drama</button>
+  </div>
+
+  <div class="slider-box">
+    <div class="slide active">
+      <div class="card" data-category="sci-fi">
+        <img src="2392.jpg">
+        <h3>Project Hail Mary</h3>
+        <p class="stars">⭐⭐⭐⭐✨ 8.4</p>
+      </div>
+      <div class="card" data-category="drama">
+        <img src="88.jpg">
+        <h3>Housemaid</h3>
+        <p class="stars">⭐⭐⭐✨✨ 7.6</p>
+      </div>
+    </div>
+
+    <div class="slide">
+      <div class="card" data-category="sci-fi">
+        <img src="77.jpg">
+        <h3>Avatar: Fire and Ash</h3>
+        <p class="stars">⭐⭐⭐⭐⭐ 9.0</p>
+      </div>
+      <div class="card" data-category="drama">
+        <img src="55.jpg">
+        <h3>Ready or Not</h3>
+        <p class="stars">⭐⭐⭐✨✨ 6.5</p>
+      </div>
+    </div>
+
+    <div class="slide">
+      <div class="card" data-category="drama">
+        <img src="75.jpg">
+        <h3>Our Fault</h3>
+        <p class="stars">⭐⭐⭐✨✨ 7.0</p>
+      </div>
+      <div class="card" data-category="drama">
+        <img src="8888.jpg">
+        <h3>Zootopia 2</h3>
+        <p class="stars">⭐⭐⭐✨✨ 7.8</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="text-align:center; margin-top:20px;">
+    <button class="btn" onclick="prevSlide()">◀ Prev</button>
+    <button class="btn" onclick="nextSlide()">Next ▶</button>
+  </div>
+</section>
+
+<!-- LOGIN MODAL -->
+<div class="login-modal">
+  <div class="login-box">
+    <span class="close-btn">&times;</span>
+    <h2>Login</h2>
+    <input type="email" placeholder="Email" id="loginEmail">
+    <input type="password" placeholder="Password" id="loginPassword">
+    <button class="submit-login">Sign In</button>
+    <p class="error-msg"></p>
+  </div>
+</div>
+
+<footer>© 2026 MovieHub | Made with 🍿 and ⭐</footer>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="./js/script.js"></script>
+</body>
+</html>

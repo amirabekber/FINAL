@@ -1,0 +1,299 @@
+/* ================= ROOT COLORS ================= */
+
+:root {
+  --red: #e50914;
+  --black: #0d0d0d;
+  --yellow: #f5c518;
+  --white: #ffffff;
+}
+
+/* ================= GENERAL ================= */
+
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: var(--black);
+  color: var(--white);
+}
+
+/* ================= HEADER ================= */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #111;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  color: var(--yellow);
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: var(--red);
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(135deg, #ff0000, #0d0d0d, #f5c518);
+}
+
+.hero h1 {
+  font-size: 70px;
+  color: var(--yellow);
+  text-shadow: 0 0 20px var(--red);
+}
+
+.hero p {
+  font-size: 20px;
+}
+
+/* ================= BUTTON ================= */
+
+.btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  font-size: 18px;
+  background: var(--red);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: var(--yellow);
+  color: black;
+  transform: scale(1.05);
+}
+
+/* ================= NEW MOVIES (SLIDER) ================= */
+
+.new-movies {
+  text-align: center;
+  padding: 40px;
+}
+
+.slider-box {
+  position: relative;
+}
+
+.slide {
+  display: none;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.slide.active {
+  display: grid;
+}
+
+.card {
+  background: #1a1a1a;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.stars {
+  color: var(--yellow);
+}
+
+/* ================= MOVIES PAGE ================= */
+
+.movies-page {
+  padding: 40px;
+}
+
+.movies-hero {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.movies-hero h1 {
+  font-size: 50px;
+  color: var(--yellow);
+  text-shadow: 0 0 20px var(--red);
+}
+
+.movies-hero p {
+  color: #ccc;
+}
+
+/* FILTERS */
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.filters button {
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  background: #1a1a1a;
+  color: white;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.filters button:hover {
+  background: var(--red);
+  transform: scale(1.1);
+}
+
+/* MOVIES GRID */
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+/* MOVIE CARD */
+
+.movie-card {
+  background: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.movie-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(229, 9, 20, 0.3);
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.movie-card h3 {
+  margin: 10px 0 5px;
+}
+
+/* STARS */
+
+.stars {
+  color: var(--yellow);
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  margin-top: 40px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .movies-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .slide {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+}
+
+
+.login-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.login-box {
+  background: white;
+  padding: 30px;
+  width: 300px;
+  border-radius: 10px;
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.login-box {
+  background: white;
+  padding: 30px;
+  width: 300px;
+  border-radius: 10px;
+  position: relative;
+  text-align: center;
+}
+
+.login-box input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+.close-btn {
+  position: absolute;
+  right: 10px;
+  top: 5px;
+  cursor: pointer;
+  font-size: 22px;
+}
+
+.error-msg {
+  color: red;
+  font-size: 14px;
+}
